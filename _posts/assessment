@@ -1,3 +1,7 @@
+---
+title: assessment
+layout: page
+---
 # The first task was to assess the structure of the account books
 The account books are yearly documents that are 60+ pages long, but since different sections of the books are linked, not all of this is "raw data." In other words, much of it is a bit redundant, or can be inferred from the information in other sections. Since the most labourious part of data analysis is often transcription, structuring, cleaning up, etc., this might be a blessing for historians. If you can just do the operations of the accountant to derive some of the pages, then you don't have to mess around with transcribing all 60 pages.
 
