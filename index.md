@@ -24,5 +24,5 @@ The first task was assessing the structure of the HBC's Account books
 # Links
 Background / data assessment
 Outputs
-[Assessment](_pages/assessment.md)
+[Assessment](assessment.md)
 
