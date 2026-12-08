@@ -1,3 +1,7 @@
+---
+
+---
+
 Welcome to my digital history project. 
 
 The HBC's early modern account books are *relational databases*, or series of linked tables.
