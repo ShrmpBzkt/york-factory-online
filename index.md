@@ -1,6 +1,4 @@
-# This will be my home page.
-
-Welcome to my digital hifstory project. 
+Welcome to my digital history project. 
 
 The HBC's early modern account books are *relational databases*, or series of linked tables.
 
@@ -26,5 +24,5 @@ The first task was assessing the structure of the HBC's Account books
 # Links
 Background / data assessment
 Outputs
-
+[Assessment](_pages/assessment.md)
 
