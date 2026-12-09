@@ -18,7 +18,7 @@ However, I think shoes and stockings are some of the most popular items in my da
 
 # Guys
 
-<img width="1600" height="1600" alt="arc_diagram_visualization" src="https://github.com/user-attachments/assets/f2a0d2d2-d0c6-45f8-94c7-19655437231e" />
+<img style="max-width: 100%; height: auto;" alt="arc_diagram_visualization" src="https://github.com/user-attachments/assets/f2a0d2d2-d0c6-45f8-94c7-19655437231e" />
 
 When I filtered to look only at guys, something interesting happened. Two "communities" were detected and nearly everyone from the Sevearn post was in just one of the communities. This is encouraging - the model is showing that there is more similarity between the material lives of people at Sevearn than between people at Sevearn and York Fort - something I would expect to see!
 
@@ -54,7 +54,7 @@ df5.to_csv("item_class_network.csv", index = False)
 ```
 With this edgelist I generated this visualization
 
-<img width="1128" height="1040" alt="force_layout_visualization (2)" src="https://github.com/user-attachments/assets/578c8ad2-fa2b-45f7-9ee3-916a545e3a5b" />
+<img style="max-width: 100%; height: auto;" alt="force_layout_visualization (2)" src="https://github.com/user-attachments/assets/578c8ad2-fa2b-45f7-9ee3-916a545e3a5b" />
 
 This doesn't show that much, but it gives me some ideas about how something like this could be useful.
 
