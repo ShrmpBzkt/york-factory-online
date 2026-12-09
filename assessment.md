@@ -7,7 +7,7 @@ The account books are yearly documents that are 60+ pages long, but since differ
 
 For example, here is what the itemized *ledger* looks like. 
 
-<img width="1326" height="208" alt="Duffels2" src="https://github.com/user-attachments/assets/64177d56-efae-43be-9ea3-10993d4f8dde" />
+<img style="max-width: 100%; height: auto;" alt="Duffels2" src="https://github.com/user-attachments/assets/64177d56-efae-43be-9ea3-10993d4f8dde" />
 
 
 This ledger balances all the duffels (a wool fabric) that came into the fort against all that left the fort (the circled totals must balance.) It says exactly where in the book it is getting its information from.
@@ -31,7 +31,7 @@ I mapped out where the data is flowing around the many different accounts in the
 
 I know this is hard to read, but I just want to communicate the process here.
 
-<img width="817" height="805" alt="Screenshot 2026-12-06 at 5 39 00 PM" src="https://github.com/user-attachments/assets/0843b79b-3eda-49c6-b285-170e96e637be" />
+<img style="max-width: 100%; height: auto;" alt="Screenshot 2026-12-06 at 5 39 00 PM" src="https://github.com/user-attachments/assets/0843b79b-3eda-49c6-b285-170e96e637be" />
 
 What I determined from this is that I only need to transcribe a few accounts - about 10 pages worth in this year's books - rather than the entire books, and I would have all the data I need to reproduce the other pages of the account book.
 
