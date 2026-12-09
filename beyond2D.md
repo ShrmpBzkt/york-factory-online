@@ -11,7 +11,7 @@ This is a small dataset, but nonetheless a few seemingly meaningful connections 
 
 # Items
 
-<img width="1128" height="1040" alt="force_layout_visualization" src="https://github.com/user-attachments/assets/c78edfab-6df5-4421-9bab-24309213f178" />
+<img style="max-width: 100%; height: auto;" alt="force_layout_visualization" src="https://github.com/user-attachments/assets/c78edfab-6df5-4421-9bab-24309213f178" />
 
 When I filtered to look only at the items, the strongest connection is between stockings and shoes; people who were buying stockings tended to also buy shoes.
 However, I think shoes and stockings are some of the most popular items in my dataset.
