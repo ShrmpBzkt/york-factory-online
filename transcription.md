@@ -6,6 +6,8 @@ I cut my losses with the OCR stuff and decided to just get myself some data to w
 
 I manually transcribed two spreadsheets containing data from the 1689 York Factory Account Book (HBCA B239/d/1): Men's Debts and For Beaver Traded.
 
+<a href="https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M665/B239-D-1.pdf">This is what the accounts look like.</a>
+
 # Men's Debts are the record of company employee's purchases from the company store
 
 They are recorded in quantity and value in pounds. I only transcribed the quantity to avoid redundancy. (We will find a proxy for pounds spent later.)
