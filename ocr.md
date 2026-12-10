@@ -79,13 +79,9 @@ I think something of a problem is that I doubt these models are used to deal wit
 
 <details>
   <summary>I would also put some thought into what ethical and creative use of AI looks like in the context of a digitization project that aims towards decolonization.</summary>
-  <p>This is the hidden text that will slide down or appear immediately once the summary block above is clicked by the user.</p>
-</details>
-
-     <details>
-  <summary>Read More</summary>
-    <p>Some research notes from Nov 17 2026</p>p
-    <p>Just this past weekend I was learning about Kevin O'Leary's datacentre planned for Northern Alberta. The massive project's water use is being challenged by the Sturgeon Lake Cree First Nation, and I imagine this is harbinger of many more projects like this.</p>
+     
+<p>Some research notes from Nov 17 2026</p>
+<p>Just this past weekend I was learning about Kevin O'Leary's datacentre planned for Northern Alberta. The massive project's water use is being challenged by the Sturgeon Lake Cree First Nation, and I imagine this is harbinger of many more projects like this.</p>
 
 <p>Northern Indigenous groups often haven't faced the same extremity of pressure of settlement as groups to the south have (because climate), but they've instead faced industry - resource extraction, hydroelectric - that interferes with their treaty rights, and I can see the AI frenzy introducing a forceful new wave of industrial colonialism. The north is an attractive setting for these hyperscale data centre projects: low land cost, low energy cost, cold climate, lower population. Thinking about this makes my skin crawl.</p>
 
