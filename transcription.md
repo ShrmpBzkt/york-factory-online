@@ -30,7 +30,7 @@ Leafe Tobacco,lbs,d-1,,3,
 # By Beaver Traded is the amount of goods traded to Indigenous consumers
 Included here is also a helpful rate of exchange, and sometimes illegible totals in Made Beaver, the HBC's imaginary accounting unit.
 
-<img style="max-width: 100%; height: auto;" alt="Screenshot 2026-12-09 at 10 52 41 PM" src="https://github.com/user-attachments/assets/921ab2ce-1d4d-4a37-b06b-aaec06d10530" />
+
 
 <img style="max-width: 100%; height: auto;" alt="Screenshot 2026-12-09 at 10 55 33 PM" src="https://github.com/user-attachments/assets/3530cc7f-1b08-41f1-85dc-f1176c4aebf3" />
 
