@@ -2,6 +2,7 @@
 title: Welcome to my digital history project. 
 layout: default
 ---
+# Welcome to my digital history project.
 
 ##  The HBC's early modern account books are analogue *relational databases*, or series of linked tables.
 
@@ -16,7 +17,7 @@ My mission:
 # Can I make a digital relational database that mirrors the structure of the HBC's account books?
 
 
-The first task is to <a href="https://shrmpbzkt.github.io/york-factory-online/assessment">Assess</a> the original database to see what I need to digitize.
+The first task is to <a href="https://shrmpbzkt.github.io/york-factory-online/assessment">assess</a> the original database to see what I need to digitize.
 
 <details>
   <summary>Some more background...</summary>
