@@ -16,7 +16,7 @@ My mission:
 # Can I make a digital relational database that mirrors the structure of the HBC's account books?
 
 
-The first task is to <a href=https://shrmpbzkt.github.io/york-factory-online/assessment>Assess</a> the original database to see what I need to digitize.
+The first task is to <a href="https://shrmpbzkt.github.io/york-factory-online/assessment">Assess</a> the original database to see what I need to digitize.
 
 <details>
   <summary>Some more background...</summary>
