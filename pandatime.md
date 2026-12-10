@@ -39,4 +39,4 @@ I am now melding spreadsheets together! Have I attained "relational database"?
 
 This is only beginning to approach the goals of the project I set out with, and I could keep plugging away...
 
-...but <a href="https://shrmpbzkt.github.io/york-factory-online/beyond2D"> the void was calling me to go beyond the spreadsheet.
+...but <a href="https://shrmpbzkt.github.io/york-factory-online/beyond2D"> the void </a> was calling me to go beyond the spreadsheet.
