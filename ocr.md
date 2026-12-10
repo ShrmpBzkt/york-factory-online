@@ -10,6 +10,7 @@ I think it certainly *could* work. I experimented with Qwen, LightOnOCR, and Gem
 <a href="https://colab.research.google.com/drive/1FwkT_SlSG2gJpjQ9yS9QT9b5TN5j8ZTI#scrollTo=xslDZQmADxDI">One nifty little thing that did work was using regular expressions to generate a list of URLs to download, back when I thought I would be needing more than one document.</a>
 
 Here is a really promising result I got from Gemini:
+
 Input:
 <img style="max-width: 100%; height: auto;" alt="ocrsample" src="https://github.com/user-attachments/assets/e2360d27-eb8e-457c-a4c1-c66f6ade975c" />
 
