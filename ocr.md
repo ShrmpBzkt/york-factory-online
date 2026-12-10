@@ -77,10 +77,13 @@ I think something of a problem is that I doubt these models are used to deal wit
 
 
 
-<p>
-I would also put some thought into what ethical and creative use of AI looks like in the context of a digitization project that aims towards decolonization.
-  <span id="dots">...</span>
-  <span id="more-text" style="display: none;">
+<details>
+  <summary>I would also put some thought into what ethical and creative use of AI looks like in the context of a digitization project that aims towards decolonization.</summary>
+  <p>This is the hidden text that will slide down or appear immediately once the summary block above is clicked by the user.</p>
+</details>
+
+     <details>
+  <summary>Read More</summary>
     <p>Some research notes from Nov 17 2026</p>p
     <p>Just this past weekend I was learning about Kevin O'Leary's datacentre planned for Northern Alberta. The massive project's water use is being challenged by the Sturgeon Lake Cree First Nation, and I imagine this is harbinger of many more projects like this.</p>
 
@@ -89,8 +92,6 @@ I would also put some thought into what ethical and creative use of AI looks lik
 <p>I have a healthy amount of luddic skepticism and I generally hate most things to do with AI. I hate the personal aversion to friction people develop with chatbots, I hate the political role of "AI" as a way to wave away social problems ("we can solve social problems by throwing computing power at them in the future"), I hate inelegant, resource-intensive solutions to simple problems. That said, Gemini is really really really good at OCR. In my situation of being a graduate student who can't hire an RA to do transcription for me, AI OCR is likely a pretty effective labour-saving tool that could make my life easier (if transcription is an important task).</p>
 
 <p>I started my history practice with research-inflected art projects, so I think about method in a poetic or aesthetic sense sometimes. Since my work focuses on early moments of Northern diplomacy and colonialism, I think extra sensitivity is required here. I don't think using a chatbot to do work for you sometimes is necessarily bad, and I know the computing I'm doing is a drop in the ocean. But since I have the luxury of experimenting and playing around with things, it's worth playing around with my negative feelings about it. It would be super cool to OCR a bunch of early HBC texts with computing power from a project that supports Indigenous sovereignty. It doesn't feel super cool to do it using Gemini.</p>
-  </span>
-</p>
-<button id="toggle-btn" onclick="toggleText()">Read More</button>
+</details>
 
 These are all very big things to figure out. Instead I will <a href="https://shrmpbzkt.github.io/york-factory-online/assessment">do it the old-fashioned way</a>.
