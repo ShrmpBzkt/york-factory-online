@@ -14,6 +14,8 @@ They are recorded in quantity and value in pounds. I only transcribed the quanti
 
 So we started with this:
 
+<img style="max-width: 100%; height: auto;" alt="Screenshot 2026-12-09 at 10 52 41 PM" src="https://github.com/user-attachments/assets/f48b8fa8-b5f1-4bb2-a29f-5a96a7c41f70" />
+
 And we ended up with something like this:
 
 ```
@@ -27,6 +29,8 @@ Leafe Tobacco,lbs,d-1,,3,
 
 # By Beaver Traded is the amount of goods traded to Indigenous consumers
 Included here is also a helpful rate of exchange, and sometimes illegible totals in Made Beaver, the HBC's imaginary accounting unit.
+
+<img style="max-width: 100%; height: auto;" alt="Screenshot 2026-12-09 at 10 52 41 PM" src="https://github.com/user-attachments/assets/921ab2ce-1d4d-4a37-b06b-aaec06d10530" />
 
 
 Sometimes the exchange rate is at x per beaver. Sometimes its as beavers per x. I made a column for both so I didn't have to do math right now and could just transcribe.
@@ -59,4 +63,4 @@ Black Lead,Pigment,Adornment
 Blankets ,Blankets,Textiles
 ```
 
-Next was doing freaky spreadsheet stuff with python.
+Next was doing <a href="http://shrmpbzkt.github.io/york-factory-online/pandatime">freaky spreadsheet stuff with python.</a>
