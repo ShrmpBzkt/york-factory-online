@@ -93,4 +93,4 @@ I think something of a problem is that I doubt these models are used to deal wit
 <p>I started my history practice with research-inflected art projects, so I think about method in a poetic or aesthetic sense sometimes. Since my work focuses on early moments of Northern diplomacy and colonialism, I think extra sensitivity is required here. I don't think using a chatbot to do work for you sometimes is necessarily bad, and I know the computing I'm doing is a drop in the ocean. But since I have the luxury of experimenting and playing around with things, it's worth playing around with my negative feelings about it. It would be super cool to OCR a bunch of early HBC texts with computing power from a project that supports Indigenous sovereignty. It doesn't feel super cool to do it using Gemini.</p>
 </details>
 
-These are all very big things to figure out. Instead I will <a href="https://shrmpbzkt.github.io/york-factory-online/assessment">do it the old-fashioned way</a>.
+These are all very big things to figure out. Instead I will <a href="https://shrmpbzkt.github.io/york-factory-online/transcription">do it the old-fashioned way</a>.
