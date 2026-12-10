@@ -1,5 +1,6 @@
 ---
 title: Welcome to my digital history project. 
+layout: default
 ---
 
 ##  The HBC's early modern account books are analogue *relational databases*, or series of linked tables.
