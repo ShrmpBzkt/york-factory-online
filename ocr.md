@@ -33,8 +33,9 @@ I had high standards, as it was important for this project that I get near-perfe
 
 <p>In short, I already had structured data, so for my purposes I wanted an exact replica of elements of that data, not an approximation. 
 </p>
-</details>
+</details><br>
 
+# Thinking through the problems
 I think it certainly *could* work. I experimented with Qwen, LightOnOCR, and Gemini.
 
 Here is a really promising result I got from Gemini:
