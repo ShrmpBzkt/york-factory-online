@@ -6,7 +6,7 @@ I cut my losses with the OCR stuff and decided to just get myself some data to w
 
 I manually transcribed two spreadsheets containing data from the 1689 York Factory Account Book (HBCA B239/d/1): Men's Debts and For Beaver Traded. This 1689 data is what the rest of my experiment is based on.
 
-<a href="https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M665/B239-D-1.pdf">This is what the accounts look like.</a>
+<a href="https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M665/B239-D-1.pdf">This is what the original 1689 accounts look like, for reference.</a>
 
 # Men's Debts are the record of company employee's purchases from the company store
 
@@ -14,11 +14,11 @@ They are recorded in quantity and value in pounds. I only transcribed the quanti
 
 "Transcription" isn't the right word - I made a lot of transformational decisions in order to get this data into a manageable data model. For example, buttons are recorded in Grosses and Dozens (units of 144 and 12). I decided to do away with the Grosses and just do dozens. But then I had to represent 4 buttons as 0.333 dozen. Lots of decisions were made.
 
-So we started with this:
+So I started with this:
 
 <img style="max-width: 100%; height: auto;" alt="Screenshot 2026-12-09 at 10 52 41 PM" src="https://github.com/user-attachments/assets/f48b8fa8-b5f1-4bb2-a29f-5a96a7c41f70" />
 
-And we ended up with something like this:
+And ended up with something like this:
 
 ```
 Item,Unit,Unit_Source,Peter_Bridges_York,Francis_Hildsley_York,
@@ -69,7 +69,7 @@ Since it seemed important to preserve original wording more often than not, I ne
 
 # I made a spreadsheet to classify items
 
-Leaving quirky wording intact meant that my data would be less useful. "7 long knives, 8 long jack knives and 20 box handle knives" is an odd lump of words and quantities that it is hard to derive meaning from. "35 knives" is much more helpful. 
+Leaving quirky wording intact meant that my data would be less useful. "7 long knives, 8 long jack knives and 20 box handle knives" is an odd lump of words and quantities that is hard to derive meaning from. "35 knives" is much more helpful. 
 
 I created a third csv that tags each item with a "type" and a "class." This way I could preserve data for specific types of items while allowing for a way to view all the different kinds of knives as one "type" of item, or "tools" as a class of item.
 
