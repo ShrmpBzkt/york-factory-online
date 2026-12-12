@@ -3,29 +3,45 @@ title: is this a relational database?
 layout: default
 ---
 
-I made a <a href="https://colab.research.google.com/drive/17eR1ihmZmhKWyGz8P9TlBW13de3934b1?usp=sharing">Colab Jupyter notebook</a>. That's where all these charts come from.
+I played around with my csv files in this <a href="https://colab.research.google.com/drive/17eR1ihmZmhKWyGz8P9TlBW13de3934b1?usp=sharing">Colab Jupyter notebook</a>. I used the pandas and matplotlib python libraries to do most of the stuff I did.
 
+# Getting used to pandas and matplotlib
 
-# Table 1: just the data
+Before I started on this notebook, I played around with my personal gym data to get a feel for these tools. That is the only interaction I have with spreadsheets in my day-to-day life. I know that data really well and I know what it means, so it was easy to know when changes I made screwed up my analysis. For example, changing null values to zeros resulted in my average bench press getting absurdly small - this showed me how null and 0 are not the same thing in a pandas dataframe.
+
+After that, I played around with the HBC data. I ran into a lot of confusing issues that turned out to be because of a "/" in my numeric data. I only discovered this with Shawn's help.
+
+# Process
+
+I built up my toolkit through a couple youtube tutorials (<a href="https://www.youtube.com/watch?v=VXtjG_GzO7Q&t=2876s">Bro Code</a> and <a href="https://www.youtube.com/watch?v=TPivN7tpdwc&t=584s">Alex the Analyst</a>). Then, I googled issues as they came up, which was often. I ended up on stack overflow and in the documentation for pandas and matplotlib a lot. I found helpful answers in google's AI overview frequently. If these sources weren't helpful, I asked the Gemini thingy that is built in to Colab. If I was just copying code from somewhere, I tried to play around with the code so I knew what it was doing.
+
+I'm not used to having so many little questions that AI tools are actually helpful for. Since I don't know the terminology of what I'm trying to do, AI suggested tools that would have been really hard to find on my own without building up a lot of background information (specifically, the pandas "melt" function). In the Pandas documentation, it explains "melt" as similar to "unpivoting" a table. I do not know what that means. I think that the documentation assumes that Pandas users are seasoned spreadsheet wizards who need a tool that is more capacious than Excel.
+
+I was really grateful to the YouTube tutorials, as they explained the tools without assuming that I have that background. I wouldn't even say that the YouTube tutorials were more basic, they just have a different target audience.
+
+# Some Outputs
+This is all in the Colab notebook too.
+
+## Table 1: just the data
 
 I made a table showing the quantities of goods that were traded for beaver. I filtered to just return the top sellers.
 
 <img style="max-width: 100%; height: auto;" alt="table1" src="https://github.com/user-attachments/assets/fe096df1-b6ab-4bce-97ec-1752e647a024" />
 
-# Table 2: the data + math
+## Table 2: the data + math
 
 I used Pandas to generate a new column in my dataframe that shows the total value (in Beaver) of goods purchased by Indigenous consumers.
 This was a bit tricky, as I had two different columns with two different kinds of price conversions.
 
 <img style="max-width: 100%; height: auto;" alt="table2" src="https://github.com/user-attachments/assets/ad972d3f-6979-4bc6-a7dd-10a3b7de0d33" />
 
-# Table 3: a comparison
+## Table 3: a comparison
 
 Here is the previous data plus the same items by quantity - you would get a totally different picture depending on how you looked at it.
 
 <img style="max-width: 100%; height: auto;" alt="table3" src="https://github.com/user-attachments/assets/781b2001-91b3-468f-8f88-ad263442d321" />
 
-# Table 4: funny business
+## Table 4: Merged data
 
 Here, I obtained _unique insights_ by taking the price data from the Traded table and plopping it into the Men's Debts table. I used the Items as an index to find rows that were in both sheets, kept those rows and got rid of the rest. 
 
