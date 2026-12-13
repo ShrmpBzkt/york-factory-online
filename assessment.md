@@ -40,3 +40,7 @@ What I determined from this is that I only need to transcribe a few accounts - a
 # The other thing that's going on here
 
 My background in history is in historical costuming and reconstructing historical dress. I think I'm doing something kind of similar here. I am reconstructing the structure of this database in order to really understand how it goes together. It is one thing to know the structure of this database well enough to use it, but it's another thing to know it well enough to reconstruct it. You notice the quirks more. For example, at a cursory glance you might not notice exactly how "made beaver" operates in these texts. You might think shirts were traded for "made beavers." No. it is a currency conversion. It is not saying "this is how many shirts we got" it is saying "if you MAKE the value of the shirts BEAVER, this many shirts is this much when MADE BEAVER."
+
+# Reference
+
+My understanding of how these books works is from a combination of close reading of the sources and the work of 
