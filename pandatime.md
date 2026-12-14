@@ -11,15 +11,17 @@ Before I started on this notebook, I played around with my personal gym data to 
 
 After that, I played around with the HBC data. I ran into a lot of confusing issues that turned out to be because of a "/" in my numeric data. I only discovered this with Shawn's help. I somehow missed that in my small dataset that I manually transcribed, so that impressed upon me how important clean-up is when working with a larger amount of data. 
 
+<body style="color:red;">
 # Process
 
-<p style="color:red;">This is a paragraph.I built up my toolkit through a couple youtube tutorials (<a href="https://www.youtube.com/watch?v=VXtjG_GzO7Q&t=2876s">Bro Code</a> and <a href="https://www.youtube.com/watch?v=TPivN7tpdwc&t=584s">Alex the Analyst</a>). Then, I googled issues as they came up, which was often. I ended up on stack overflow and in the documentation for pandas and matplotlib a lot. I found helpful answers in google's AI overview frequently (usually I just scroll past this, but I found when I was searching a new error message every few minutes, it was hard to ignore the easy answers, and they were often right.) If these sources weren't helpful, I asked the Gemini thingy that is built in to Colab. If I was just copying code from somewhere (Stack Overflow, Google AI overview, or Gemini), I tried to play around with the code a little so I at least knew what it was doing.</p>
+I built up my toolkit through a couple youtube tutorials (<a href="https://www.youtube.com/watch?v=VXtjG_GzO7Q&t=2876s">Bro Code</a> and <a href="https://www.youtube.com/watch?v=TPivN7tpdwc&t=584s">Alex the Analyst</a>). Then, I googled issues as they came up, which was often. I ended up on stack overflow and in the documentation for pandas and matplotlib a lot. I found helpful answers in google's AI overview frequently (usually I just scroll past this, but I found when I was searching a new error message every few minutes, it was hard to ignore the easy answers, and they were often right.) If these sources weren't helpful, I asked the Gemini thingy that is built in to Colab. If I was just copying code from somewhere (Stack Overflow, Google AI overview, or Gemini), I tried to play around with the code a little so I at least knew what it was doing.
 
 I'm not used to having so many little questions that AI tools are actually helpful for, and it makes sense that AI answers are better for basic coding questions than they are at historical research. Language models have access to everything that happens online, and a lot of teaching and learning about coding happens online.
 
 Since I don't know the terminology of what I'm trying to do, AI suggested tools that would have been really hard to find on my own without building up a lot of background information (specifically, the pandas "melt" function). In the Pandas documentation, it explains "melt" as similar to "unpivoting" a table. I do not know what that means. I think that the documentation assumes that Pandas users are seasoned spreadsheet wizards who need a tool that is more capacious than Excel.
 
-I was really grateful to the YouTube tutorials, as they explained the tools without assuming that I have that background. I wouldn't even say that the YouTube tutorials were more basic, they just have a different target audience.
+I was really grateful to the YouTube tutorials, as they explained the tools without assuming that I have that background. I wouldn't even say that the YouTube tutorials were more basic, they just have a different target audience. 
+</body>
 
 # Some Outputs
 This is all in the Colab notebook too.
