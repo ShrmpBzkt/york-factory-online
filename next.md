@@ -24,7 +24,7 @@ Value of total servant purchases Made Beaver: 12
 Total Indigenous purchases: 22
 Total Indigenous purchases Made Beaver:  44
 ```
-
+<small>(these are made up values, just to illustrate)</small>
 It would also be cool to use the item "classes" I developed to return a result like this:
 ```
 Class: Textile Yardage
@@ -33,6 +33,7 @@ Total servant purchases: 18 yards
 Total Indigenous purchases: 157 yards
 Total Indigenous purchases Made Beaver: 224
 ```
+
 I think I could figure that out, but it would have a lot more steps. (More pandas shenanigans to sum the item classes, etc.)
 
 ## Transcription/OCR
