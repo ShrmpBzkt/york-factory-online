@@ -9,18 +9,18 @@ I played around with my csv files in this <a href="https://colab.research.google
 
 Before I started on this notebook, I played around with my personal gym data to get a feel for these tools. That is the only interaction I have with spreadsheets in my day-to-day life. I know that data really well and I know what it means, so it was easy to know when changes I made screwed up my analysis. For example, changing null values to zeros resulted in my average bench press getting absurdly small - this showed me how null and 0 are not the same thing in a pandas dataframe.
 
-After that, I played around with the HBC data. I ran into a lot of confusing issues that turned out to be because of a "/" in my numeric data. I only discovered this with Shawn's help. I somehow missed that in my small dataset that I manually transcribed, so that impressed upon me how important clean-up is when working with a larger amount of data. 
+<p style="color:darkred;">>After that, I played around with the HBC data. I ran into a lot of confusing issues that turned out to be because of a "/" in my numeric data. I only discovered this with Shawn's help. I somehow missed that in my small dataset that I manually transcribed, so that impressed upon me how important clean-up is when working with a larger amount of data. </p>
 
-<h1 style="color:red;">
+<h1 style="color:darkred;">
 Process </h1>
-<p style="color:red;">
+<p style="color:darkred;">
 I built up my toolkit through a couple youtube tutorials (<a href="https://www.youtube.com/watch?v=VXtjG_GzO7Q&t=2876s">Bro Code</a> and <a href="https://www.youtube.com/watch?v=TPivN7tpdwc&t=584s">Alex the Analyst</a>). Then, I googled issues as they came up, which was often. I ended up on stack overflow and in the documentation for pandas and matplotlib a lot. I found helpful answers in google's AI overview frequently (usually I just scroll past this, but I found when I was searching a new error message every few minutes, it was hard to ignore the easy answers, and they were often right.) If these sources weren't helpful, I asked the Gemini thingy that is built in to Colab. If I was just copying code from somewhere (Stack Overflow, Google AI overview, or Gemini), I tried to play around with the code a little so I at least knew what it was doing.</p>
-<p style="color:red;">
+<p style="color:darkred;">
 I'm not used to having so many little questions that AI tools are actually helpful for, and it makes sense that AI answers are better for basic coding questions than they are at historical research. Language models have access to everything that happens online, and a lot of teaching and learning about coding happens online.</p>
-<p style="color:red;">
+<p style="color:darkred;">
 Since I don't know the terminology of what I'm trying to do, AI suggested tools that would have been really hard to find on my own without building up a lot of background information (specifically, the pandas "melt" function). In the Pandas documentation, it explains "melt" as similar to "unpivoting" a table. I do not know what that means. I think that the documentation assumes that Pandas users are seasoned spreadsheet wizards who need a tool that is more capacious than Excel.</p>
-<p style="color:red;">
-I was really grateful to the YouTube tutorials, as they explained the tools without assuming that I have that background. I wouldn't even say that the YouTube tutorials were more basic, they just have a different target audience. 
+<p style="color:darkred;">
+I was really grateful to the YouTube tutorials, as they explained the tools without assuming that I have that background. I wouldn't even say that the YouTube tutorials were more basic, they just have a different target audience and therefor make different assumptions about what you already know.
 </p>
 
 # Some Outputs
