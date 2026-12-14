@@ -7,7 +7,7 @@ I'm going to call this experiment "done," but I have some ideas of next steps if
 In class and while working on my experiment I developed python skills that will allow me to:
 - accept user input
 - define functions
-- us try/except
+- use try/except
 - use for loops, if, etc.
 - use regular expressions
 - use pandas. indexing, merging, slicing, etc.
@@ -15,23 +15,24 @@ In class and while working on my experiment I developed python skills that will 
 With those skills, I can imagine how to put together a text-based program that would allow a user to ask about a particular item in my data and the program would return information similar to the HBC ledger. (Though lacking the data of the journals that weren't transcribed e.g. fort expenses.) It would take a fair bit of work to figure out, but I can at least imagine how it would work. 
 
 It could return a result like this:
-``
-Item: Painted Calico Shirts
+
+```
+Item: Painted Calico Shirt
 Value Made Beaver: 2
 Total servant purchases: 6 [unit could show up here for items that sold by lb, oz, etc.]
 Value of total servant purchases Made Beaver: 12
 Total Indigenous purchases: 22
 Total Indigenous purchases Made Beaver:  44
-``
+```
 
 It would also be cool to use the item "classes" I developed to return a result like this:
-``
+```
 Class: Textile Yardage
 Items in Class: Chints, Bayes, Serge, Duffels
 Total servant purchases: 18 yards
 Total Indigenous purchases: 157 yards
 Total Indigenous purchases Made Beaver: 224
-``
+```
 I think I could figure that out, but it would have a lot more steps. (More pandas shenanigans to sum the item classes, etc.)
 
 ## Transcription/OCR
