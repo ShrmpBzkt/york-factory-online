@@ -9,12 +9,12 @@ I manually transcribed two spreadsheets containing data from the 1689 York Facto
 <a href="https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M665/B239-D-1.pdf">This is what the original 1689 accounts look like, for reference.</a>
 
 These are my transcriptions:<br>
-<a href="http://shrmpbzkt.io/assets/mens_debts.csv">
+<a href="http://shrmpbzkt.io/york-factory-online/assets/mens_debts.csv">
 mens_debts.csv</a><br>
-<a href="http://shrmpbzkt.io/assets/traded.csv">
+<a href="http://shrmpbzkt.io/york-factory-online/assets/traded.csv">
 traded.csv</a><br>
 And a separate file of metadata that seemed useful (described below)
-<a href="http://shrmpbzkt.io/assets/item_class.csv">
+<a href="http://shrmpbzkt.io/york-factory-online/assets/item_class.csv">
 item_class.csv</a><br>
 
 # Men's Debts are the record of company employee's purchases from the company store
