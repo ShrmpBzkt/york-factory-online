@@ -12,7 +12,7 @@ I manually transcribed two spreadsheets containing data from the 1689 York Facto
 These are my transcriptions:<br>
 <a href="https://raw.githubusercontent.com/ShrmpBzkt/york-factory-online/refs/heads/main/assets/mens_debts.csv">
 mens_debts.csv</a><br>
-<a href="https://github.com/ShrmpBzkt/york-factory-online/blob/main/assets/traded.csv">
+<a href="https://raw.githubusercontent.com/ShrmpBzkt/york-factory-online/refs/heads/main/assets/traded.csv">
 traded.csv</a><br>
 And a separate file of metadata that seemed useful (described below)
 <a href="https://raw.githubusercontent.com/ShrmpBzkt/york-factory-online/refs/heads/main/assets/item_class.csv">
