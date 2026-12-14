@@ -15,8 +15,8 @@ layout: default
 ### The first task is to <a href="https://shrmpbzkt.github.io/york-factory-online/assessment">assess</a> the original database to see what I need to digitize.
 ___
 
-<h3 style="color:red;"> How to navigate this website if you are, ahem, a professor marking it for a class assignment</h3>
-<p style="color:red;">You can go through the website in a linear, essay-like way by going through the sidebar links in order. I've tried to be comprehensive so that someone who I have not talked to about my project at all can understand what I'm going on about, and so that I have a good record of this project for my own reference. That means there is a lot of information. Feel free to skip parts that seem tedious. I've collapsed some information in little "read more" things - they disrupt the narrative flow but seemed important to include.<br>
+<h3 style="color:darkred;"> How to navigate this website if you are, ahem, a professor marking it for a class assignment</h3>
+<p style="color:darkred;">You can go through the website in a linear, essay-like way by going through the sidebar links in order. I've tried to be comprehensive so that someone who I have not talked to about my project at all can understand what I'm going on about, and so that I have a good record of this project for my own reference. That means there is a lot of information. Feel free to skip parts that seem tedious. I've collapsed some information in little "read more" things - they disrupt the narrative flow but seemed important to include.<br>
 
 You can also just click around and engage with this in a non-linear fashion if you prefer. It is a website. 🤷‍♀️ Just don't miss the Colab notebook in "What if Excel was code." That is where technical bits of my experiment live.</p>
 
@@ -26,7 +26,7 @@ ____
 
 
 
-<details style="color:red;">
+<details style="color:darkred;">
   <summary>A few more thoughts on the connection between 1600s accounting and digital relational databases.</summary>
   <p>In the 1600s, the HBC's accountants used these linked tables to double-check their numbers, assess performance, and record how values are flowing from one account to another. This accounting can seem dry, but it was a vital operation of empire: it allowed business information to be transmitted across the ocean, prevented fraud and theft, and allowed complex financing of colonial ventures. Without double-entry bookkeeping (the conventional structure of relational database used by accountants in the period), decisions would be slower, uncertain, and less systematic.</p>
 
