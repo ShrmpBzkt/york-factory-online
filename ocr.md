@@ -15,7 +15,7 @@ It did not work.
 
 I had high standards, as it was important for this project that I get near-perfect results.
 
-<details>
+<details style="color:darkred;">
   <summary>Here is a long description of why I think that is important featuring *ahem* ideas from the course readings.</summary>
      
 <p>There are real affordances that come from the machine-learning-based ability to look at a gigantic corpus of information - "distant viewing" or "distant reading."</p> 
