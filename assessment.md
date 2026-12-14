@@ -37,14 +37,15 @@ I roughly mapped out where the data is flowing around the many different account
 
 What I determined from this is that I only need to transcribe a few of the journals rather than the entire book. For the 1689 account book, I could have everything I need from about 10 transcribed pages, rather than 60.
 
+<h1 style="color:darkred;">
+Data modelling as historical reconstruction</h1>
 
-# Data modelling as historical reconstruction
-
+<p style="color:darkred;">
 I realized my experiment is a bit like methods in historical reconstruction, reenactment, and experimental archaeology.
 
 My background in history is in historical costuming. I like going through the motions of figuring out how something would have actually gone together. I think you can learn a lot from that process. It is one thing to know the structure of these account books well enough to use it, but it's another thing to know it well enough to reconstruct it.
 
-By thinking through the technical operations of the accountant, I am questioning how it all goes together and how these documents were produced. Producing these books would have been an extremely labourious process, so the decisions the accountant makes are noteworthy. Whenever information is recorded in a particular way, it probably says something about the company's operations. For example, only some values are converted to "Made Beaver." Why were these values important to monitor in a standardized way, while others weren't?
+By thinking through the technical operations of the accountant, I am questioning how it all goes together and how these documents were produced. Producing these books would have been an extremely labourious process, so the decisions the accountant makes are noteworthy. Whenever information is recorded in a particular way, it probably says something about the company's operations. For example, only some values are converted to "Made Beaver." Why were these values important to monitor in a standardized way, while others weren't? </p>
 
 <a href="http://shrmpbzkt.github.io/ocr"> The next task was to get all the files I needed and OCR them. </a>
 
