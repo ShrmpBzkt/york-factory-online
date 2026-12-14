@@ -44,7 +44,7 @@ Included here is also a helpful rate of exchange and totals in Made Beaver(MB), 
 <img style="max-width: 100%; height: auto;" alt="Screenshot 2026-12-09 at 10 55 33 PM" src="https://github.com/user-attachments/assets/3530cc7f-1b08-41f1-85dc-f1176c4aebf3" />
 
 
-Sometimes the exchange rate is at x per beaver. Sometimes its as beavers per x. I made a column for both so I didn't have to do math right now and could just transcribe.
+Sometimes the exchange rate is at x per beaver. Sometimes its as beavers per x. I made a column for both so I didn't have to do too much math right now and could just transcribe.
 I got something like this:
 ```
 Item,Unit,Traded,Standard_x_per_beaver,Standard_skins_per_x
@@ -56,7 +56,7 @@ Tobacco Brazil,lbs,812,0.5,
 ```
 I didn't bother writing down the totals in beaver, since we should be able to calculate those from the exchange rate.
 
-A smarter way to handle the exchange rate would have been to make 2 columns called something like "exchange_item" and "exchange_beaver", and just input what is literally in the text. Then I would avoid doing math while transcribing (and possibly making mistakes). Then the two columns could be mathed together later to make an exchange rate.
+A smarter way to handle the exchange rate would have been to make 2 columns called something like "exchange_item" and "exchange_beaver", and just input what is literally in the text. Then I would avoid doing any math at all while transcribing (and possibly making mistakes). Then the two columns could be mathed together later to make an exchange rate.
 
 so
 "39 shoes at 3 per beaver
