@@ -8,7 +8,7 @@ I manually transcribed two spreadsheets containing data from the 1689 York Facto
 
 <a href="https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M665/B239-D-1.pdf">This is what the original 1689 accounts look like, for reference.</a>
 
-These are my transcriptions:
+These are my transcriptions:<br>
 <a href="http://shrmpbzkt.io/assets/mens_debts.csv">
 mens_debts.csv</a><br>
 <a href="http://shrmpbzkt.io/assets/traded.csv">
@@ -21,7 +21,7 @@ item_class.csv</a><br>
 
 They are recorded in quantity and value in pounds. I transcribed only the quantity and not the value. This was to avoid redundancy and to give myself a little puzzle later. (We will find a proxy for pounds spent later.)
 
-"Transcription" isn't the right word - I made a lot of transformational decisions in order to get this data into a manageable format. For example, buttons are recorded in Grosses and Dozens (units of 144 and 12). I decided to do away with the Grosses and just do dozens. But then I had to represent 4 buttons as 0.333 dozen. Lots of decisions were made, but I tried to make my data model as similar as possible to what seemed to be the data model of the 17th century accountant.
+<p style="color:darkred;">"Transcription" isn't the right word - I made a lot of transformational decisions in order to get this data into a manageable format. For example, buttons are recorded in Grosses and Dozens (units of 144 and 12). I decided to do away with the Grosses and just do dozens. But then I had to represent 4 buttons as 0.333 dozen. Lots of decisions were made, but I tried to make my data model as similar as possible to what seemed to be the data model of the 17th century accountant.</p>
 
 So I started with this:
 
@@ -70,9 +70,9 @@ shoes, 39, 3, 1
 vermillion, 10, 1, 2 
 ```
 
-# Trusting 17th century logic
+<h1 style="color:darkred;">Trusting 17th century logic</h1>
 
-The process of manually transcribing the account books as csv's was really helpful for figuring out a data model and getting to know my source better. I couldn't wave any little theoretical problems away, and instead I had to actually do something when I was confronted with something like "duffels" in Traded but "blue duffels" in Men's Debts. I developed ways of double-checking information in other parts of the account book when there was a smudge, giving me more familiarity with how data was flowing around the book. I also developed a lot of confidence in the accountant. He seems to have been meticulous in his math and copying, and the numbers always add up. I ended up trusting the idiosyncrasies of the text: if he is recording something differently in different places, there is probably a reason. I didn't take many liberties when standardizing different entries.
+<p style="color:darkred;">The process of manually transcribing the account books as csv's was really helpful for figuring out a data model and getting to know my source better. I couldn't wave any little theoretical problems away, and instead I had to actually do something when I was confronted with something like "duffels" in Traded but "blue duffels" in Men's Debts. I developed ways of double-checking information in other parts of the account book when there was a smudge, giving me more familiarity with how data was flowing around the book. I also developed a lot of confidence in the accountant. He seems to have been meticulous in his math and copying, and the numbers always add up. I ended up trusting the idiosyncrasies of the text: if he is recording something differently in different places, there is probably a reason. I didn't take many liberties when standardizing different entries.</p>
 
 Since it seemed important to preserve original wording more often than not, I needed a way to smooth out the idiosyncracies:
 
