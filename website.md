@@ -25,15 +25,17 @@
 
 
 ### The technical side of things:
-- This website is built with Github Pages, which allows you to turn a github repository of markdown files into website easily. It 
+- This website is built with Github Pages, which allows you to turn a github repository of markdown files into website easily. Pages uses Jekyll to turn the markdown files into similarly-formatted html pages, with additional formatting coming from theme files. I don't really understand how this all works under the hood, but you end up with 3 or 4 different languages going on at once if you need them for customization, or you can just use markdown and keep it simple.
 - I have a general understanding of what HTML and CSS are from when I was 9 years old and enjoyed customizing my Neopets page. This came in handy.
 - I couldn't get Pages to work on my own repository and I wasn't sure what was going wrong, so I just copied the Github Pages tutorial repository we made in class and changed things to suit me.
-- There are only a few themes that worked with Github Pages out of the box. I found a compatible theme I liked (minimal) and added it to the _config.yml file like in the tutorial.
-- I customized my sidebar. This required some googling, but I found that if you find the github repository for a theme, you can copy its _layouts files and add those to your repository. If its in your repository, then Jekyll/Github Pages will know to override the theme with the layout files in your repository. I added some custom html (just links and my demon gif) and deleted other stuff.  
-- I needed to do some html fiddling to format things, for example adjusting image size and putting in page breaks manually in places that the markdown wasn't being read. This was easy to find solutions for.
+- There are only a few themes that worked with Github Pages out of the box. I found a compatible theme I liked ("Minimal") and added it to the a "_config.yml" file in the repository
+- I customized my sidebar. This required some googling, but I found that if you find the github repository for a theme, you can copy its "_layouts" files and add those to your repository. If it's in your repository, then Jekyll/Github Pages will know to override the theme with the layout files in your repository. I added some custom html this way (just links and my demon gif) and deleted other stuff.
+- I needed to do some html fiddling to format things, for example adjusting image size and putting in page breaks manually in places that the markdown wasn't being read. This was easy to find solutions for by googling.
 
-## What I would change
-- I find it a bit hard to read. Maybe the theme is too narrow for so much text? Maybe it's the font?
-- I would add a clear way to download a .zip file with my CSVs and a readme in one place, but I am tired so this project is done.
+<h1 style="color:red;"> The End?</h1>
+<p style ="color:red;">If you've been following the links in a linear fashion, I suppose this is the end of my project. If this were an essay, this would be where conclusions go.  It is not an essay, so instead they have been peppered throughout where they are most relevant. Here is another gif of a demon from Ars Moriendi: </p>
+<img width="480" height="1024" alt="Untitled 03-17-2026 10-53-23 (1)" src="https://github.com/user-attachments/assets/020ed15a-2e74-4978-8e0b-d801cb2d000a" /><br>
+
+
 
 🎉🎉🎉🎉🎉🎉
