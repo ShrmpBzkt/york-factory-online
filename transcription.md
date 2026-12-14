@@ -2,17 +2,26 @@
 title: doing transcription
 layout: default
 ---
-I cut my losses with the OCR stuff and decided to just get myself some data to work with through brute force.
+I cut my losses with the OCR stuff and decided to just get myself some data to work with through brute force. I really scaled back my ambitions and just focused on a couple accounts from the 1689 account book that could be linked together.
 
 I manually transcribed two spreadsheets containing data from the 1689 York Factory Account Book (HBCA B239/d/1): Men's Debts and For Beaver Traded. This 1689 data is what the rest of my experiment is based on.
 
 <a href="https://pam.minisisinc.com/DIGITALOBJECTS/Access/HBCA%20Microfilm/1M665/B239-D-1.pdf">This is what the original 1689 accounts look like, for reference.</a>
 
+These are my transcriptions:
+<a href="http://shrmpbzkt.io/assets/mens_debts.csv">
+mens_debts.csv</a><br>
+<a href="http://shrmpbzkt.io/assets/traded.csv">
+traded.csv</a><br>
+And a separate file of metadata that seemed useful (described below)
+<a href="http://shrmpbzkt.io/assets/item_class.csv">
+item_class.csv</a><br>
+
 # Men's Debts are the record of company employee's purchases from the company store
 
-They are recorded in quantity and value in pounds. I only transcribed the quantity to avoid redundancy and to give myself a little puzzle later. (We will find a proxy for pounds spent later.)
+They are recorded in quantity and value in pounds. I transcribed only the quantity and not the value. This was to avoid redundancy and to give myself a little puzzle later. (We will find a proxy for pounds spent later.)
 
-"Transcription" isn't the right word - I made a lot of transformational decisions in order to get this data into a manageable data model. For example, buttons are recorded in Grosses and Dozens (units of 144 and 12). I decided to do away with the Grosses and just do dozens. But then I had to represent 4 buttons as 0.333 dozen. Lots of decisions were made.
+"Transcription" isn't the right word - I made a lot of transformational decisions in order to get this data into a manageable format. For example, buttons are recorded in Grosses and Dozens (units of 144 and 12). I decided to do away with the Grosses and just do dozens. But then I had to represent 4 buttons as 0.333 dozen. Lots of decisions were made, but I tried to make my data model as similar as possible to what seemed to be the data model of the 17th century accountant.
 
 So I started with this:
 
