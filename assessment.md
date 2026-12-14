@@ -47,7 +47,7 @@ My background in history is in historical costuming. I like going through the mo
 
 By thinking through the technical operations of the accountant, I am questioning how it all goes together and how these documents were produced. Producing these books would have been an extremely labourious process, so the decisions the accountant makes are noteworthy. Whenever information is recorded in a particular way, it probably says something about the company's operations. For example, only some values are converted to "Made Beaver." Why were these values important to monitor in a standardized way, while others weren't? </p>
 
-<a href="http://shrmpbzkt.github.io/ocr"> The next task was to get all the files I needed and OCR them. </a>
+<a href="http://shrmpbzkt.github.io/york-factory-online/ocr"> The next task was to get all the files I needed and OCR them. </a>
 
 # Reference
 
