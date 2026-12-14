@@ -5,6 +5,9 @@ layout: default
 # First I obtained my files
 I did a nifty little thing with regular expressions and python to generate a list of URLs I needed to download<a href="https://colab.research.google.com/drive/1FwkT_SlSG2gJpjQ9yS9QT9b5TN5j8ZTI#scrollTo=xslDZQmADxDI"> in this Colab notebook.</a>
 
+While this python script was overkill for the purposes of my small experiment, it would be useful in a scaled-up version of this project. I was inspired by <a href="https://programminghistorian.org/en/lessons/applied-archival-downloading-with-wget">Kellen Kurchinski's tutorial for downloading archival material</a> but needed to use some different tools for my purposes. Namely, regular expression capture groups.
+
+I saved my urls in a .txt file and downloaded them with wget. This took an hour because of the low download speed I used in my command, but oh well.
 
 # Then, I tried to do Transcription with Vision-Language-Models
 
@@ -35,7 +38,7 @@ I had high standards, as it was important for this project that I get near-perfe
 </p>
 </details><br>
 
-# Thinking through the problems
+## Thinking through the problems
 I think it certainly *could* work. I experimented with Qwen, LightOnOCR, and Gemini.
 
 Here is a really promising result I got from Gemini:
@@ -90,17 +93,18 @@ The Overwritten Invojce Continu[ed]
      { Ditto receiued . . . . . 24 } 1283
      { Box ditto remaines . . . 92 }
 ```
+It's basically perfect.
 
 But things broke down when I fed it too much stuff at once.
 It gave me back things that looked like a transcription of my documents at first glance, but rows and columns and values were mixed up all over the place.
 
-I tried using notebooks that Shawn made that break things up into little chunks and then feed it to a VLM, but the models those used couldn't do accurate transcriptions of even one chunk of my text. I am confident that between the right model and the right pipeline/prompts it could all work amazingly, but the learning curve felt a bit too steep and I wanted to save my messing around energy for something easier to learn.
+I tried using notebooks for LightOn and Qwen that Shawn made that break things up into little chunks and then feed it to a VLM, but they struggled to accurately transcribe even little chunks of my text. On top of that the errors seemed difficult to detect and fix - values in the wrong columns, extra digits, and hallucinated words. I am confident that between the right model and the right pipeline/prompts it could all work, but the learning curve felt a bit too steep and I wanted to save my messing around energy for something easier to learn.
 
 ### If I were to try to get this to work, here are some ideas:
 - Do a first pass of a few documents to build up a dictionary of fur trade items.
 - Make a data model using these items
 - Make sure the OCR was split up into little chunks
-- Figure out how to make it return a "structured output" that uses my already-established data model
+- Figure out how to make it return a "structured output" that uses my already-established data model (this is something I read about, but I don't understand how it works)
 - Add in some checks to make sure numbers are adding up (i.e. last year's "remaining in inventory" should carry over to the next year) and use those checks to fix mistakes manually
 
 
@@ -119,4 +123,4 @@ I tried using notebooks that Shawn made that break things up into little chunks 
 
 
 
-These are all very big things to figure out. Instead I will <a href="https://shrmpbzkt.github.io/york-factory-online/transcription">do it the old-fashioned way</a>.
+These are all very big things to figure out. Instead I decided to just <a href="https://shrmpbzkt.github.io/york-factory-online/transcription">do it the old-fashioned way</a>.
