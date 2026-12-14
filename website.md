@@ -32,9 +32,9 @@
 - I customized my sidebar. This required some googling, but I found that if you find the github repository for a theme, you can copy its "_layouts" files and add those to your repository. If it's in your repository, then Jekyll/Github Pages will know to override the theme with the layout files in your repository. I added some custom html this way (just links and my demon gif) and deleted other stuff.
 - I needed to do some html fiddling to format things, for example adjusting image size and putting in page breaks manually in places that the markdown wasn't being read. This was easy to find solutions for by googling.
 
-<h1 style="color:red;"> The End?</h1>
-<p style ="color:red;">If you've been following the links in a linear fashion, I suppose this is the end of my project. If this were an essay, this would be where conclusions go.  It is not an essay, so instead they have been peppered throughout where they are most relevant. Here is another gif of a demon from Ars Moriendi: </p>
-<img width="480" height="1024" alt="Untitled 03-17-2026 10-53-23 (1)" src="https://github.com/user-attachments/assets/020ed15a-2e74-4978-8e0b-d801cb2d000a" /><br>
+<h1 style="color:darkred;"> The End?</h1>
+<p style ="color:darkred;">If you've been following the links in a linear fashion, I suppose this is the end of my project. If this were an essay, this would be where conclusions go.  It is not an essay, so instead they have been peppered throughout where they are most relevant. Here is another gif of a demon from Ars Moriendi: </p>
+<img width="120" height="231" alt="Untitled 03-17-2026 10-53-23 (1)" src="https://github.com/user-attachments/assets/020ed15a-2e74-4978-8e0b-d801cb2d000a" /><br>
 
 
 
