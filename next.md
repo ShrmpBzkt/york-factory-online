@@ -43,4 +43,4 @@ The transcription problem is still out of my grasp. I feel like VLM transcriptio
 
 With the data I transcribed, I could create some useful visualizations for my Master's research project. I study cotton shirts in the fur trade, so I could use this data to illustrate the context of textile consumption that these shirts existed in - the number of textile items on offer, the % of spending textiles represented, etc. I am making a 10 minute short film, so a chart could be useful to quickly communicate an idea that I wouldn't have room for in my script.
 
-But for now, I just needed to <a href="http://shrmpbzkt.github.io/website">make a website to record my experiment</a>.
+But for now, I just needed to <a href="http://shrmpbzkt.github.io/york-factory-online/website">make a website to record my experiment</a>.
